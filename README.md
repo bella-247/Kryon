@@ -95,6 +95,24 @@ Most existing project generators are limited to fixed templates and don't handle
 
 ---
 
+## 💎 Why Kryon is Better
+
+While there are many scaffolding tools, Kryon is designed to be the **long-term architect** of your project, not just a one-time generator.
+
+### 1. Agnostic & Unbiased
+Unlike tools built by cloud providers (AWS, Vercel, Google), Kryon is completely agnostic. It doesn't push you toward a specific hosting service or proprietary ecosystem. You own your stack, your infrastructure, and your deployment.
+
+### 2. Intelligent Evolution
+Most generators create code that is "frozen in time." Kryon tracks the blueprints used to generate your project. When best practices change or dependencies update, Kryon can propose migrations and updates to keep your project modern without manual refactoring.
+
+### 3. Infrastructure as a First-Class Citizen
+Kryon doesn't stop at `src/`. It understands that a modern app needs a `Dockerfile`, a `docker-compose.yml`, and a CI/CD pipeline. By generating these alongside your code, Kryon ensures your app is "deploy-ready" from minute one.
+
+### 4. Smart Validation
+Kryon acts as a senior architect. It knows that certain ORMs don't play well with certain databases, or that some CI tools have limitations with specific frameworks. It catches these conflicts *before* you write a single line of code.
+
+---
+
 ## ✨ In One Sentence
 
 > **Kryon is a smart, configurable project architect that automates full‑stack project scaffolding, deployment setup, and ongoing best‑practice evolution — for any stack you choose.**
