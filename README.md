@@ -1,6 +1,22 @@
 # 🛠️ Kryon — Smart Full‑Stack Project Architect
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Status: Alpha](https://img.shields.io/badge/Status-Alpha-orange.svg)](#roadmap)
+
 Kryon is a next‑generation project scaffolding and automation tool. It doesn't just generate starter projects—it intelligently **composes, configures, and evolves** modern full‑stack applications based on declarative specifications.
+
+---
+
+## 📖 Table of Contents
+- [🚀 Core Capabilities](#-core-capabilities)
+- [📊 Why Kryon?](#-why-kryon)
+- [✨ In One Sentence](#-in-one-sentence)
+- [🛠️ Getting Started](#-getting-started)
+- [🤝 Contributing](#-contributing)
+- [🗺️ Roadmap](#-roadmap)
+- [💬 Community & Support](#-community--support)
+- [📄 License](#-license)
 
 ---
 
@@ -82,6 +98,65 @@ Most existing project generators are limited to fixed templates and don't handle
 ## ✨ In One Sentence
 
 > **Kryon is a smart, configurable project architect that automates full‑stack project scaffolding, deployment setup, and ongoing best‑practice evolution — for any stack you choose.**
+
+---
+
+## 🛠️ Getting Started
+
+> [!NOTE]
+> Kryon is currently in its early architectural phase. We are actively building the core engine and defining the blueprint specification.
+
+### Prerequisites
+- **Node.js** (v18 or higher)
+- **npm** or **yarn**
+- **Docker** (optional, for infrastructure testing)
+
+### Local Setup
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/your-org/kryon.git
+   cd kryon
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Run in development mode:**
+   ```bash
+   npm run dev
+   ```
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions of all kinds! Whether you're fixing a bug, suggesting a feature, or improving documentation, your help is appreciated.
+
+### How to Help
+- **Core Engine:** Help us build the logic that interprets configurations and generates code.
+- **Blueprints:** Create and share blueprints for your favorite tech stacks.
+- **Validation Logic:** Improve the smart compatibility engine to prevent configuration errors.
+- **Documentation:** Help us make Kryon easier to understand and use.
+
+Please see our [Contributing Guidelines](CONTRIBUTING.md) for more details.
+
+---
+
+## 🗺️ Roadmap
+
+- [ ] **Phase 1:** Core CLI and basic Next.js/Prisma scaffolding.
+- [ ] **Phase 2:** Smart compatibility engine and validation rules.
+- [ ] **Phase 3:** Docker and CI/CD workflow generation.
+- [ ] **Phase 4:** Plugin system and Blueprint ecosystem.
+- [ ] **Phase 5:** Project evolution and migration helpers.
+
+---
+
+## 💬 Community & Support
+
+- **GitHub Issues:** For bug reports and feature requests.
+- **Discussions:** For architectural questions and general talk.
+- **Twitter/X:** Follow us for updates [@KryonArchitect](https://twitter.com).
 
 ---
 
